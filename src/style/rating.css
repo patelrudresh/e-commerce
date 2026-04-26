@@ -1,0 +1,101 @@
+/* MAIN */
+.rating-section {
+  padding: 60px 20px;
+  background: #000;
+  color: white;
+  text-align: center;
+   background-image: url("../../public/bg1.png"); /* ✅ public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+/* TOP */
+.rating-top{
+   background-image: url("../../public/bg5.png"); /* ✅ public folder */
+  background-size: 20%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.rating-top h2 {
+  font-size: 40px;}
+
+.rating-top span {
+  font-size: 16px;
+  color: #ccc;
+}
+
+.stars {
+  color: gold;
+  margin-top: 5px;
+}
+
+/* GRID */
+.rating-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CARD */
+.r-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #111;
+  border: 1px solid cyan;
+  text-align: left;
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* TITLE */
+.card-header h3 {
+  font-size: 16px;
+}
+
+/* RIGHT SIDE */
+.card-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  font-size: 12px;
+}
+
+/* DATE */
+.date {
+  color: #aaa;
+}
+
+/* AUTHOR */
+.author {
+  color: cyan;
+}
+
+/* TEXT */
+.r-card p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* HOVER */
+.r-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px cyan;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .rating-cards {
+    grid-template-columns: 1fr;
+  }
+}

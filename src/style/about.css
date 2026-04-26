@@ -1,0 +1,109 @@
+/* MAIN */
+.about {
+  padding: 40px 20px;
+  text-align: center;
+ 
+}
+
+/* 🔥 3 COLUMN LAYOUT */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* LEFT + RIGHT COLUMN */
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* SMALL CARD */
+.about-card {
+  width: 200px;
+  height: 140px;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  text-align: center;
+
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* OVERLAY */
+.about-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  border-radius: 12px;
+}
+
+.about-card h3,
+.about-card p {
+  position: relative;
+  z-index: 1;
+}
+
+/* BIG CARD CENTER */
+.about-big-card {
+  width: 300px;
+  height: 300px;
+  border-radius: 12px;
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* BUTTON */
+.btn {
+  padding: 10px 20px;
+    width: 60px;        /* 🔥 same width & height */
+  height: 60px;
+
+  border-radius: 50%;
+  border: none;
+  background: rgb(109, 95, 95);
+  cursor: pointer;
+}
+.btn1 {
+  display: block;          /* 🔥 full width behavior */
+  margin: 30px auto 0;     /* 🔥 center horizontally */
+
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+
+  background: rgb(248, 248, 248);
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-big-card {
+    width: 100%;
+    height: 200px;
+  }
+
+  .about-card {
+    width: 100%;
+  }
+}

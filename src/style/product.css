@@ -1,0 +1,116 @@
+/* MAIN */
+.product {
+  padding: 40px 20px;
+  /* justify-content: center; */
+}
+
+
+/* HEADER */
+.product-header {
+  text-align: center;
+}
+
+/* SCROLL WRAPPER */
+.scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* CONTAINER */
+.product-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+/* HIDE SCROLLBAR */
+.product-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.product-card {
+  min-width: 200px;
+  height: 260px;
+
+  background: #060606;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+/* IMAGE */
+.product-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* TEXT */
+.product-card h3 {
+  margin-top: 10px;
+}
+
+.price {
+  color: green;
+}
+
+.rating {
+  color: orange;
+  font-size: 14px;
+}
+
+/* PLUS BUTTON */
+.plus-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+
+  background: rgb(76, 197, 210);
+  color: rgb(15, 14, 14);
+  cursor: pointer;
+}
+
+/* SCROLL BUTTON */
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: none;
+
+  background: black;
+  color: white;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .product-card {
+    min-width: 45%;   /* 🔥 2 cards visible */
+  }
+}
